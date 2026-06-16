@@ -1,0 +1,192 @@
+fileFormatVersion: 2
+guid: aa5b95f2a627df0408a5a0616748e113
+ModelImporter:
+  serializedVersion: 23
+  fileIDToRecycleName:
+    100000: //RootNode
+    100002: group1067747639
+    100004: group1095242535
+    100006: group1157687012
+    100008: group1435593031
+    100010: group1515879965
+    100012: group1537445251
+    100014: group1577128904
+    100016: group1735074713
+    100018: group1862233836
+    100020: group1899533539
+    100022: group1915142970
+    100024: group1986918197
+    100026: group2146320643
+    100028: group224613797
+    100030: group460330245
+    100032: group625570937
+    100034: group846595324
+    100036: group929479852
+    100038: group935122991
+    400000: //RootNode
+    400002: group1067747639
+    400004: group1095242535
+    400006: group1157687012
+    400008: group1435593031
+    400010: group1515879965
+    400012: group1537445251
+    400014: group1577128904
+    400016: group1735074713
+    400018: group1862233836
+    400020: group1899533539
+    400022: group1915142970
+    400024: group1986918197
+    400026: group2146320643
+    400028: group224613797
+    400030: group460330245
+    400032: group625570937
+    400034: group846595324
+    400036: group929479852
+    400038: group935122991
+    2100000: mat14
+    2100002: mat21
+    2100004: mat23
+    2100006: mat8
+    2300000: group1067747639
+    2300002: group1095242535
+    2300004: group1157687012
+    2300006: group1435593031
+    2300008: group1515879965
+    2300010: group1537445251
+    2300012: group1577128904
+    2300014: group1735074713
+    2300016: group1862233836
+    2300018: group1899533539
+    2300020: group1915142970
+    2300022: group1986918197
+    2300024: group2146320643
+    2300026: group224613797
+    2300028: group460330245
+    2300030: group625570937
+    2300032: group846595324
+    2300034: group929479852
+    2300036: group935122991
+    3300000: group1067747639
+    3300002: group1095242535
+    3300004: group1157687012
+    3300006: group1435593031
+    3300008: group1515879965
+    3300010: group1537445251
+    3300012: group1577128904
+    3300014: group1735074713
+    3300016: group1862233836
+    3300018: group1899533539
+    3300020: group1915142970
+    3300022: group1986918197
+    3300024: group2146320643
+    3300026: group224613797
+    3300028: group460330245
+    3300030: group625570937
+    3300032: group846595324
+    3300034: group929479852
+    3300036: group935122991
+    4300000: group1899533539
+    4300002: group224613797
+    4300004: group1435593031
+    4300006: group929479852
+    4300008: group1157687012
+    4300010: group460330245
+    4300012: group1735074713
+    4300014: group935122991
+    4300016: group1915142970
+    4300018: group846595324
+    4300020: group1862233836
+    4300022: group1577128904
+    4300024: group1515879965
+    4300026: group1986918197
+    4300028: group1537445251
+    4300030: group2146320643
+    4300032: group625570937
+    4300034: group1067747639
+    4300036: group1095242535
+  externalObjects: {}
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 1
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    previousCalculatedGlobalScale: 1
+    hasPreviousCalculatedGlobalScale: 0
+  tangentSpace:
+    normalSmoothAngle: 45
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 0
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
